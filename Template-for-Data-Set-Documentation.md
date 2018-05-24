@@ -4,9 +4,9 @@
 * Database Name:
 * Original Source File Name:
 
-### geometry-type: "Point"
+### geometry-type: "____"
 
-### aggregate by: rlis_neighborhood, census_blockgroup
+### aggregate by: _rlis_neighborhood, census_blockgroup_
 
 ## Data Details
 
