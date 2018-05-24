@@ -10,10 +10,10 @@
 
 ## Data Details
 
-| Field Name  | Alternate Name | Description | Data Usage | Aggregate by |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Field Name  | Alternate Name | Description | Data Usage |
+| ------------- | ------------- | ------------- | ------------- |
+|  |  |  |  |
+|  |  |  |  |
 
 *Other fields not being utilized at this time.
 
