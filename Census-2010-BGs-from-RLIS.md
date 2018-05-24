@@ -1,4 +1,4 @@
-# Census 2010 from RLIS
+# Census 2010 by Block Group from RLIS
 * Alternate Names: CENSUS BLOCK GROUPS 2010
 * File Name: blockgroup2010.geojson,
 * Database Name:
