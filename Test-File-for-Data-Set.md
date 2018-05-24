@@ -1,13 +1,17 @@
 # DataSetName
-### Alternate Names: 
+* Alternate Names:
+* File Name:
+* Database Name:
+* Original Source File Name:
 
 ## Data Details
 
-| FieldName  | AlternateName | Description | Plan/Intent for Data |
-| ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Field Name  | Alternate Name | Description | Data Usage | Aggregate by |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+*Other fields not being utilized at this time.
 
 ## Source Details
 
