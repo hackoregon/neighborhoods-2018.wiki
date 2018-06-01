@@ -4,7 +4,7 @@
 ## Data Details
 
 | Field Name  | Alternate Name | Description | Data Usage |
-| ------------- | ------------- | ------------- | ------------- |
+| --------- | ---------- | ------------- | ------------- |
 name  | neighborhood |  |  |
 total_population_2000  |  |  |  |
 total_population_2010  |  |  |  |
