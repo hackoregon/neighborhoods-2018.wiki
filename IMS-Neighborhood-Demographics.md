@@ -28,6 +28,15 @@ pc_owner-occupied_housing_units_2010  |  |  |  |
 pc_householders_living_alone_2000  |  |  |  |
 pc_householders_living_alone_2010  |  |  |  |
 
+| Dataset Name  | Field Name | data usage/computation | API to serve |
+| ------------- | ------------- | ------------- | ------------- |
+ims_nbrhd_demographics | name  | use to join to rlis_neighborhoods | ? |
+ims_nbrhd_demographics | total_population_2000  |  | value by rlis_neighborhood |
+ims_nbrhd_demographics | total_population_2010  |  | value by rlis_neighborhood |
+ims_nbrhd_demographics | pc_household_with_children_under_18_2000  |  | value by rlis_neighborhood |
+ims_nbrhd_demographics | pc_household_with_children_under_18_2010  |  | value by rlis_neighborhood |
+
+
 ## Source Details
 
 ## Source Notes
