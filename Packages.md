@@ -1,4 +1,5 @@
-#Greenspace
+# Greenspace
+
 | Fndn or Slide? | Dataset | Attributes | View in DB? | Aggregation | Time Component | Display | Display_Name | Dashboard Stats
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 Foundation I - attr 1 (Default) | ims_nbrhd_demographics | total_population_2010 | n/a | rlis_neighborhood (name of nbrhd to join ims demographics w/ rlis neigborhoods)  | Not used | chloropleth of population? | "2010 Total Population" | half donut? |
